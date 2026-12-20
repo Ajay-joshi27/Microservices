@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rGAPnzZ31JTuRelU7v6J">
+    <mxGraphModel dx="910" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="120" width="120" x="334" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-2" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="145" width="145" x="520" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="120" width="120" x="100" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Eureka server&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="160" x="320" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="MS2 notification service&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="160" x="500" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Ms1 order service" vertex="1">
+          <mxGeometry height="30" width="145" x="95" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="9991" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="9992" vertex="1">
+          <mxGeometry height="30" width="60" x="560" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="8761" vertex="1">
+          <mxGeometry height="30" width="60" x="354" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="/api/stock/{itemId}" vertex="1">
+          <mxGeometry height="30" width="250" x="70" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="/api/orders/{itemId}/check" vertex="1">
+          <mxGeometry height="30" width="280" x="510" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Anp4uHwBY_n_48AQvXwF-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="localhost::8761/" vertex="1">
+          <mxGeometry height="30" width="145" x="330" y="23" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
